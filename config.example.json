@@ -1,5 +1,12 @@
 {
-  "username": "Bot",
-  "server": "example.server",
-  "password": "xxxxxxxxxxx"
+    "host": "man.serveminecraft.net",
+    "port": 25565,
+    "bots": [
+        {
+            "auth": "",
+            "username": "",
+            "mc_password": "",
+            "server_password": ""
+        }
+    ]
 }
