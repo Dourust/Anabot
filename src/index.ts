@@ -2,6 +2,7 @@ import * as mineflayer from "mineflayer";
 import Anabot from "./bot";
 import readline from "readline";
 import { loadConfig } from "./configLoader";
+import path from "path";
 
 const configs = loadConfig();
 
@@ -13,6 +14,8 @@ if (!firstConfig) {
 let anabot = new Anabot(
     mineflayer.createBot(firstConfig.botOptions),
     firstConfig.server_password,
+    path.join(process.cwd(), "src/command/commands"),
+    firstConfig.player_whitelist,
 );
 
 anabot.on("chat", (msg) => {

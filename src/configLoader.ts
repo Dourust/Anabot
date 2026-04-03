@@ -6,6 +6,7 @@ type Auth = "offline" | "microsoft" | "mojang";
 type Config = {
     botOptions: BotOptions;
     server_password: string;
+    player_whitelist: string[];
 };
 
 type RawBotConfig = {
@@ -13,6 +14,7 @@ type RawBotConfig = {
     username: string;
     mc_password?: string;
     server_password: string;
+    player_whitelist: string[];
 };
 
 type RawConfig = {
@@ -46,6 +48,7 @@ export function loadConfig(): Config[] {
         return {
             botOptions,
             server_password: bot.server_password,
+            player_whitelist: bot.player_whitelist,
         };
     });
 }

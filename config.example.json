@@ -6,7 +6,8 @@
             "auth": "",
             "username": "",
             "mc_password": "",
-            "server_password": ""
+            "server_password": "",
+            "players_whitelist": [""]
         }
     ]
 }
