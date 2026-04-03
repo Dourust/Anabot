@@ -1,5 +1,5 @@
 export interface Message {
-  team: string;
-  name: string;
-  text: string;
+	team: string;
+	name: string;
+	text: string;
 }

@@ -8,41 +8,41 @@ const configs = loadConfig();
 
 const firstConfig = configs[0];
 if (!firstConfig) {
-    throw new Error("No bot configurations found in config.json");
+	throw new Error("No bot configurations found in config.json");
 }
 
 let anabot = new Anabot(
-    mineflayer.createBot(firstConfig.botOptions),
-    firstConfig.server_password,
-    path.join(process.cwd(), "src/command/commands"),
-    firstConfig.player_whitelist,
+	mineflayer.createBot(firstConfig.botOptions),
+	firstConfig.server_password,
+	path.join(process.cwd(), "src/command/commands"),
+	firstConfig.player_whitelist,
 );
 
 anabot.on("chat", (msg) => {
-    console.log(`${msg.team} ${msg.name}: ${msg.text}`);
+	console.log(`${msg.team} ${msg.name}: ${msg.text}`);
 });
 
 anabot.on("whisper", (msg) => {
-    console.log(`${msg.name} whisper: ${msg.text}`);
-    anabot.bot.chat(msg.text);
+	console.log(`${msg.name} whisper: ${msg.text}`);
+	anabot.bot.chat(msg.text);
 });
 
 anabot.on("team", (msg) => {
-    console.log(`team ${msg.name}: ${msg.text}`);
+	console.log(`team ${msg.name}: ${msg.text}`);
 });
 
 anabot.on("ally", (msg) => {
-    console.log(`ally ${msg.team} ${msg.name}: ${msg.text}`);
+	console.log(`ally ${msg.team} ${msg.name}: ${msg.text}`);
 });
 
 anabot.on("system", (msg) => {
-    console.log(msg.text);
+	console.log(msg.text);
 });
 
 const rl = readline.createInterface({
-    input: process.stdin,
-    output: process.stdout,
+	input: process.stdin,
+	output: process.stdout,
 });
 rl.on("line", (input) => {
-    anabot.bot.chat(input);
+	anabot.bot.chat(input);
 });

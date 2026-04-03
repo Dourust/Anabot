@@ -1,13 +1,13 @@
 {
-    "host": "man.serveminecraft.net",
-    "port": 25565,
-    "bots": [
-        {
-            "auth": "",
-            "username": "",
-            "mc_password": "",
-            "server_password": "",
-            "players_whitelist": [""]
-        }
-    ]
+	"host": "man.serveminecraft.net",
+	"port": 25565,
+	"bots": [
+		{
+			"auth": "",
+			"username": "",
+			"mc_password": "",
+			"server_password": "",
+			"players_whitelist": [""]
+		}
+	]
 }
